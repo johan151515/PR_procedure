@@ -1,3 +1,8 @@
+if not exists (select name from sys.databases where name = 'ferias')
+begin
+    create database ferias;
+    end; 
+   go
 use ferias;
 go
 
